@@ -1,5 +1,7 @@
 # PMO Project Portfolio & Milestone Tracker (Power BI)
 
+> **Note:** This portfolio project uses a synthetic, self-constructed dataset designed to simulate a realistic enterprise PMO environment.
+> 
 An interactive 2-page Power BI dashboard designed for PMO, IT Governance, and Controlling stakeholders to monitor project budgets, cost variances, delivery performance, and overdue milestones.
 
 ## Dashboard Preview
